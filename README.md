@@ -1,8 +1,6 @@
 # ☕ Sytra Cafe — QR Code Cafe Ordering & Management System
 
-<p align="center">
-  <img src="icons/logo.png" alt="Sytra Cafe Logo" width="120" />
-</p>
+
 
 <p align="center">
   <strong>Real-Time QR Code Cafe Ordering & Management System powered by Firebase Firestore</strong>
