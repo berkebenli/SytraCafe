@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sytra Cafe - Yönetim</title>
+    <link rel="stylesheet" href="admin.css">
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Sytra Cafe - Yönetim Paneli</h1>
+    </header>
+    <main>
+        <!-- Masalar -->
+        <section id="tables">
+            <h2>Masalar</h2>
+            <div id="table-grid"></div>
+        </section>
+        
+        <!-- Sipariş Detayları -->
+        <section id="order-details" class="hidden">
+            <h2 id="order-title">Sipariş Detayları</h2>
+            
+            <!-- Sipariş Bilgileri -->
+            <div id="order-info"></div>
+            
+            <!-- Sipariş Detayları Butonları -->
+            <div class="order-detail-buttons">
+                <button id="prepare-order">Sipariş Hazırlanıyor</button>
+                <button id="payment-completed">Ödeme Alındı</button>
+                <button id="close-order-details">Kapat</button>
+            </div>
+            
+            <!-- Masa Toplam -->
+            <div class="table-total hidden">
+                <h3 id="table-total-amount"></h3>
+            </div>
+        </section>
+        
+        <!-- Görevli Çağrıları -->
+        <section id="staff-calls">
+            <h2>Görevli Çağrıları</h2>
+            <ul id="staff-call-list"></ul>
+        </section>
+        
+    </main>
+    <footer>
+        <p>&copy; 2025 Sytra Cafe Yönetim</p>
+    </footer>
+    <script src="admin.js"></script>
+</body>
+</html>
+

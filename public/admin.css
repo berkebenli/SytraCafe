@@ -1,0 +1,134 @@
+/* Google Fonts'u ekleyelim */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif; /* Daha modern ve estetik bir yazı tipi */
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9; /* Hafif gri arka plan */
+    color: #333; /* Yazı rengi olarak koyu gri */
+}
+
+
+header {
+    background-color: #D4A373;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+#table-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 sütun yan yana */
+    gap: 15px; /* Masalar arası boşluk */
+    justify-content: center; /* Merkezleme */
+    margin-top: 20px;
+}
+
+
+.table {
+    background-color: #ddd;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    height: 100px; /* Kare şekli için */
+    width: 100%; /* Grid'e uyum sağlar */
+}
+
+.table:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.table.new-order {
+    background-color: #f44336;
+    color: white;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(255, 0, 0, 0.5); }
+    50% { box-shadow: 0 0 20px rgba(255, 0, 0, 1); }
+    100% { box-shadow: 0 0 10px rgba(255, 0, 0, 0.5); }
+}
+
+/* Yanıp Sönme Efekti */
+.table.blinking {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        background-color: #FF6347; /* Yanıp sönerken kırmızı */
+    }
+}
+
+#order-details {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.payment-completed {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.payment-completed:hover {
+    background-color: #388E3C;
+}
+.order-detail-buttons {
+    display: flex;
+    justify-content: flex-start; /* Butonları sola hizalar */
+    gap: 10px; /* Butonlar arasına boşluk ekler */
+    margin-top: 20px; /* Üstten boşluk bırakır */
+}
+
+.order-detail-buttons button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.order-detail-buttons button:hover {
+    background-color: #388E3C;
+}
+
+.table-total {
+    margin-top: 20px;
+    padding: 10px;
+    border-top: 2px solid #ddd;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
