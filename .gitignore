@@ -70,3 +70,7 @@ node_modules/
 
 # Unity / Mono runtime artifacts
 MonoBleedingEdge/
+
+# Secret Firebase Config Files
+public/firebase-config.js
+.firebaserc

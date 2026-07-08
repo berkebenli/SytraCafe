@@ -9,20 +9,8 @@ const tableNumberFromQR = getTableNumberFromURL();
 console.log("QR'den gelen masa numarası:", tableNumberFromQR); // Kontrol için log ekle
 
 
-// Firebase yapılandırması
-const firebaseConfig = {
-    apiKey: "AIzaSyBon54si_qMxR-jWCSJw5azK3O_GfxenS4",
-    authDomain: "sytracafe.firebaseapp.com",
-    projectId: "sytracafe",
-    storageBucket: "sytracafe.firebasestorage.app",
-    messagingSenderId: "37869402922",
-    appId: "1:37869402922:web:903f1cb2bc008db084fc53",
-    measurementId: "G-H6H5DBC2N2"
-};
+// Firebase yapılandırması ve db bağlantısı firebase-config.js dosyasında yapılmaktadır.
 
-// Firebase'i başlat
-firebase.initializeApp(firebaseConfig);
-const db = firebase.firestore();
 
 document.addEventListener('DOMContentLoaded', () => {
     const menuItems = document.querySelectorAll('.menu-item');
